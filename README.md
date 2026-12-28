@@ -1,76 +1,62 @@
-### Hi there, I'm Piyush Tiwari !! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+### Hi there, I'm Piyush Tiwari 👋
 
-## I'm a Full stack developer!!
+**Senior Software Engineer at [Microsoft](https://www.microsoft.com/)** on Dynamics 365 Contact Center · ~15 years building distributed systems · Pune, India
 
-I am from **India**, living in **Pune** and currently working at **[Microsoft](https://www.microsoft.com/)** 
+> I thrive on untangling complex technical architectures and making them easy to understand and execute.
 
-⚡ I love to 
-- Play mobile games. 
-- Try new technologies and share it using blogs and github projects.
+### 🧭 What I work on
 
-### Connect with me:
+- **Conversational AI & realtime voice**: speech-to-speech agents on realtime LLMs, plus agent and model orchestration
+- **Agentic AI**: MCP tool servers, AI-assisted on-call triage and LLM evaluation
+- **Data engineering & lakehouse analytics**: PySpark, Delta Lake, Microsoft Fabric, Power BI, CDC, dbt and Airflow
+- **Platform engineering**: platform security and moving monoliths to microservices
 
-[<img align="left" alt="executeitwithease.blogspot.com" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="piyusht2929 | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="piyush | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+### 🚀 Featured projects
 
+**Agentic & Voice AI**
+
+| Project | What it is |
+|---|---|
+| [realtime-voice-agent](https://github.com/piyusht007/realtime-voice-agent) | Realtime voice agent relay with barge-in, latency fillers, tool calls and human handoff over the OpenAI/Azure Realtime API (mock included) |
+| [analytics-mcp-server](https://github.com/piyusht007/analytics-mcp-server) | MCP server over a governed KPI semantic layer (DuckDB + Delta Lake) so AI agents can explain why a metric changed, using real numbers |
+| [incident-triage-agent](https://github.com/piyusht007/incident-triage-agent) | On-call triage agent: hybrid BM25 + vector runbook search, logs and incidents as MCP tools, a cited source for every step, gated by an eval in CI |
+| [llm-eval-harness](https://github.com/piyusht007/llm-eval-harness) | Golden-set evals for LLM prompts: deterministic scorers, an LLM-as-judge calibrated against human labels and a CI gate that blocks regressions |
+
+**Data Engineering & Lakehouse**
+
+| Project | What it is |
+|---|---|
+| [contact-center-lakehouse](https://github.com/piyusht007/contact-center-lakehouse) | Synthetic contact-center events flow into a Bronze/Silver/Gold Delta lakehouse (DuckDB + PySpark) and on to Power BI, with KPI parity tests |
+| [cdc-to-lakehouse](https://github.com/piyusht007/cdc-to-lakehouse) | Postgres CDC through Debezium, Kafka and Spark Structured Streaming into a Delta MERGE that stays correct under out-of-order events, duplicates and replays |
+| [lake-query-performance](https://github.com/piyusht007/lake-query-performance) | Faster dashboard queries over Delta Lake: log snapshot caching, partition and stats pruning, a local file cache and DuckDB, with a reproducible benchmark |
+| [airflow-dbt-pipeline](https://github.com/piyusht007/airflow-dbt-pipeline) | Daily batch pipeline (Airflow + dbt + DuckDB) with incremental models, SCD Type 2 snapshots and safe backfills |
+
+### 🗂️ Domains I've worked in
+
+Contact center as a service · Location, navigation & maps · Online advertising · Banking & financial services
+
+### 🔧 Tech I use
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat&logo=delta&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
 <br />
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logoColor=white)
+![OpenAI / LLMs](https://img.shields.io/badge/OpenAI%20%2F%20LLMs-412991?style=flat&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-8250DF?style=flat&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 
-### Domains worked for:
+### 🤝 Connect with me
 
-- Location, navigation and map technologies.
-- Contact center as a service.
-- Online advertising.
-- Banking and financial services.
-
-### 🔧 Languages and Tools:
-
-![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Language-Java-informational?style=flat&logo=java&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Language-Shell-informational?style=flat&logo=gnu%20bash&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Language-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Editor-IntelliJ%20IDEA-informational?style=flat&logo=intellij-idea&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Editor-Eclipse-informational?style=flat&logo=eclipse&logoColor=white&color=2bbc8a)
-<br />
-![](https://img.shields.io/badge/Architecture-Microservices-informational?style=flat&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/DevOps-CI/CD-informational?style=flat&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/DevOps-Jenkins-informational?style=flat&logo=jenkins&logoColor=white&color=2bbc8a)
-<br />
-![](https://img.shields.io/badge/Tools-Maven-informational?style=flat&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Framework-Spring-informational?style=flat&logo=spring&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Framework-Spring%20Boot-informational?style=flat&logo=spring&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Framework-AngularJS-informational?style=flat&logo=angularjs&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Framework-React-informational?style=flat&logo=react&logoColor=white&color=2bbc8a)
-<br />
-![](https://img.shields.io/badge/Testing-Junit-informational?style=flat&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Testing-Cucumber-informational?style=flat&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Testing-Karate-informational?style=flat&logoColor=white&color=2bbc8a)
-<br />
-![](https://img.shields.io/badge/VCS-Git-informational?style=flat&logo=git&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/VCS-Bitbucket-informational?style=flat&logo=bitbucket&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Collaboration-Confluence-informational?style=flat&logo=confluence&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Project%20Management-JIRA-informational?style=flat&logo=jira&logoColor=white&color=2bbc8a)
-<br />
-![](https://img.shields.io/badge/Database-MySQL-informational?style=flat&logo=mysql&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Database-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Database-ElasticSearch-informational?style=flat&logo=ElasticSearch&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Database-AWS%20Dynamo%20DB-informational?style=flat&logo=amazon&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Database-Redis-informational?style=flat&logo=redis&logoColor=white&color=2bbc8a)
-<br />
-![](https://img.shields.io/badge/Deployment-Docker-informational?style=flat&logo=docker&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Deployment-Kubernetes-informational?style=flat&logo=kubernetes&logoColor=white&color=2bbc8a)
-<br />
-![](https://img.shields.io/badge/Cloud-AWS-informational?style=flat&logo=amazon&logoColor=white&color=2bbc8a)
-
-### Applications:
-
-[<img align="left" alt="sample angular app" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/angular.svg" />][angular2-app]
-
-<br />
-
----
-
-[angular2-app]: http://furtive-hall.surge.sh/
-[website]: https://executeitwithease.blogspot.com/
-[twitter]: https://twitter.com/piyusht2929
-[linkedin]: https://www.linkedin.com/in/piyush-tiwari-8291952b/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyush-tiwari-8291952b/)
+[![Blog](https://img.shields.io/badge/Blog-executeitwithease-FF5722?style=flat&logo=blogger&logoColor=white)](https://executeitwithease.blogspot.com/)
+[![Twitter](https://img.shields.io/badge/Twitter-piyusht2929-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/piyusht2929)
